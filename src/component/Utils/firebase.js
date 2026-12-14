@@ -12,7 +12,7 @@ import { RecaptchaVerifier, signInWithPhoneNumber } from "firebase/auth";
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyAUdDNk3O4Ty00A2b9a6Vp7EZvCs-CeD0o",
+  apiKey: "",
   authDomain: "social-nest-bc98d.firebaseapp.com",
   projectId: "social-nest-bc98d",
   storageBucket: "social-nest-bc98d.firebasestorage.app",
